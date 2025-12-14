@@ -1,0 +1,10 @@
+# Google Cloud Bigtable
+google-cloud-bigtable>=2.20.0
+
+# Google Cloud Spanner
+google-cloud-spanner>=3.40.0
+
+# Optional: For better error handling and utilities
+google-auth>=2.23.0
+google-auth-oauthlib>=1.1.0
+
